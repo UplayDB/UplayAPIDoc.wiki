@@ -1,0 +1,1 @@
+[![logo](https://github.com/UplayDB/UplayAPIDoc/blob/main/logo.png)](https://github.com/UplayDB/UplayAPIDoc/wiki)
