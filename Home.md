@@ -7,7 +7,7 @@ This wiki should write down how Uplay/Ubisoft Connect API's works.
 # Documentation
 * P [/v3/profiles/sessions](/UplayDB/UplayAPIDoc/wiki/Profile-Sessions)
 * G [/v2/applications/:AppId](/UplayDB/UplayAPIDoc/wiki/Applications-with-AppId-v2)
-* G [/v1/applications/:AppId/parameters](/UplayDB/UplayAPIDoc/wiki/Applications-with-AppId-v1)
+* G [/v1/applications/:AppId/parameters](/UplayDB/UplayAPIDoc/wiki/Applications-Parameters)
 * G [/v1/spaces/news?spaceId=:SpaceId](/UplayDB/UplayAPIDoc/wiki/Space-News)
 
 
