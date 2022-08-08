@@ -3,6 +3,7 @@ Welcome to the Unofficial Uplay API Documents wiki!
 
 # About
 This wiki should write down how Uplay/Ubisoft Connect API's works.
+Not Every Space/App Request will be the same!
 
 # Documentation
 * P [/v3/profiles/sessions](/UplayDB/UplayAPIDoc/wiki/Profile-Sessions)
