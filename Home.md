@@ -9,6 +9,8 @@ This wiki should write down how Uplay/Ubisoft Connect API's works.
 * G [/v2/applications/:AppId](/UplayDB/UplayAPIDoc/wiki/Applications-with-AppId-v2)
 * G [/v1/applications/:AppId/parameters](/UplayDB/UplayAPIDoc/wiki/Applications-Parameters)
 * G [/v1/spaces/news?spaceId=:SpaceId](/UplayDB/UplayAPIDoc/wiki/Space-News)
+* G [/v1/spaces/:SpaceId](/UplayDB/UplayAPIDoc/wiki/Get-Spaces)
+* G [/v1/spaces/:SpaceId/parameters](/UplayDB/UplayAPIDoc/wiki/Get-Spaces-Parameters)
 
 
 # Methods
