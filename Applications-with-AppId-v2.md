@@ -56,3 +56,16 @@
     }
 }
 ```
+
+# Difference
+The difference between V1 and V2 is V2 give more information\
+V1 Response:
+```
+{
+    "applicationId": "f68a4bb5-608a-4ff2-8123-be8ef797e0a6",
+    "name": "Uplay Client",
+    "platform": "PC",
+    "spaceId": "e17be87d-2996-4f3b-97c4-19bb2dae2933",
+    "overrideResponse": null
+}
+```
